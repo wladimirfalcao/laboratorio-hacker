@@ -1,0 +1,17 @@
+# Meu Manifesto Pessoal — Pentest
+
+**Escrito em:** 14/12/2026  
+**Ambiente:** `~/laboratorio-hacker`
+
+## Por que eu estou aqui
+
+Não estou aqui para decorar comandos ou rodar ferramentas no automático. Estou aqui para entender como os sistemas funcionam por dentro, encontrar falhas com método e transformar esse conhecimento em defesa real — nunca para invadir o que não é meu[cite: 1].
+
+## O que eu prometo a mim mesmo
+
+1. **Escopo e autorização primeiro:** Só testo o que é meu ou o que tem permissão explícita e delimitada. Sem autorização, não é pentest.
+2. **O "porquê" antes do "como":** Entendo a lógica da vulnerabilidade e o impacto antes de executar qualquer *exploit*[cite: 1].
+3. **Metodologia acima do improviso:** Sigo etapas claras — reconhecimento, enumeração, exploração controlada e pós-exploração consciente.
+4. **Documentação como entrega:** Registro cada laboratório e descoberta com clareza, pensando na causa raiz e na correção, não apenas na prova de conceito[cite: 1].
+5. **"Não sei ainda" como ponto de partida:** Trato cada bloqueio como oportunidade de investigar, testar hipóteses e evoluir com consistência[cite: 1].
+6. **Sigilo e responsabilidade:** Protejo qualquer dado ou evidência encontrada com rigor ético absoluto.
